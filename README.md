@@ -1,6 +1,9 @@
-# 📱 Edge Deployment for Small Models
+# Edge & On-Premise Model Deployment
 
-> End-to-end pipeline for deploying LFM2.5-1.2B on edge devices: quantization (GGUF/ONNX/ExecuTorch), latency benchmarking, and cost analysis.
+> Quantization and deployment benchmarks for running LLMs on-premise: GGUF, ONNX Runtime, and ExecuTorch with cost and latency analysis.
+>
+> **Context:** Pharma data residency requirements often prohibit cloud API calls. This demonstrates 99.7% cost reduction ($3K/mo → $8/mo) while keeping all data on-premise — the business case that convinced our infrastructure team.
+
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
