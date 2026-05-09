@@ -57,3 +57,11 @@ Crossover point: edge wins at >10K queries/day for a 1.2B model.
 
 ## License
 MIT
+
+## 📸 Visual Tour
+
+![Pareto Frontier](viz/pareto_frontier.png)
+
+![Cost Comparison](viz/cost_comparison.png)
+
+---
